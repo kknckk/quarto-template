@@ -1,0 +1,15 @@
+# Chapter 01 - Wstep
+
+## Purpose
+
+This chapter demonstrates the basic structure for technical documentation in this repository.
+
+## Key Points
+
+- Keep content concise and task-oriented.
+- Prefer reproducible workflows using Nix.
+- Render outputs consistently with Quarto.
+
+## Technical Notes
+
+In a Docs-as-Code workflow, documentation is versioned, reviewed, and validated with the same discipline as source code. This improves traceability, supports collaboration through pull requests, and enables automated publishing pipelines through CI/CD.

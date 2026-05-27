@@ -1,0 +1,11 @@
+---
+title: "quarto-template"
+subtitle: "Docs-as-Code Starter"
+author: "Documentation Team"
+---
+
+# Welcome
+
+This repository is a starter template for writing technical documentation using Quarto, Nix flakes, and GitHub Actions.
+
+Use this page as the landing page for your documentation set.

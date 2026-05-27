@@ -1,0 +1,18 @@
+project:
+  type: book
+  output-dir: _site
+
+book:
+  title: "quarto-template"
+  author: "Documentation Team"
+  chapters:
+    - index.qmd
+    - content/01-wstep.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+  docx:
+    toc: true
+    reference-doc: styles/reference.docx
